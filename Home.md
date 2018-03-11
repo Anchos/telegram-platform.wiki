@@ -13,15 +13,15 @@
 
 ## Technical director / TeamLead
 #### Ben
-* Telegram: `@andy2k`, discord: `Flunked Ben#7144`
+* Telegram: `@andy2k`, discord: `Flunked Ben#7144`, github: `m-2k`
 * Skills:
 
 ## React Developers
 #### Alexander Zalishchuk
-* Telegram: `@zalishchuk`, discord: `zalishchuk#5901`
+* Telegram: `@zalishchuk`, discord: `zalishchuk#5901`, github: `???`
 * Skills:
 #### Loty Gero
-* Telegram: `@Madness_Rubicon`, discord: `Loty Gero#5386`
+* Telegram: `@Madness_Rubicon`, discord: `Loty Gero#5386`, github: `Lotgyero`
 * Skills:
 
 ## Python Developers
