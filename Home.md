@@ -31,3 +31,6 @@
 #### Morty
 * Telegram: `@fun_off`, discord: `Morty#6600`, github: `@uristlikot`, trello: `@uristlikot`
 * Skills: `Telegram`
+#### Artem Gorlanov
+* Telegram: `2006killer#1432`, discord: `@xkotix`, github: `???`, trello: `@artemgorlanov1`
+* Skills: `Machine Learning`, `Neural Networks`, `Telegram`
