@@ -18,7 +18,7 @@
 
 ## React Developers
 #### Alexander Zalishchuk
-* Telegram: `@zalishchuk`, discord: `zalishchuk#5901`, github: `zalishchuk`, github: `@zalishchuk`
+* Telegram: `@zalishchuk`, discord: `zalishchuk#5901`, github: `zalishchuk`, trello: `@zalishchuk`
 * Skills:
 #### Loty Gero
 * Telegram: `@Madness_Rubicon`, discord: `Loty Gero#5386`, github: `Lotgyero`, trello: `@lotygero`
