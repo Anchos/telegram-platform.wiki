@@ -14,20 +14,20 @@
 ## Technical director / TeamLead
 #### Ben
 * Telegram: `@andy2k`, discord: `Flunked Ben#7144`, github: `m-2k`, trello: `@m_2k`
-* Skills:
+* Skills: `Software Architect`, `SPA`, `UI/UX`, `Binary Protocols`
 
 ## React Developers
 #### Alexander Zalishchuk
 * Telegram: `@zalishchuk`, discord: `zalishchuk#5901`, github: `zalishchuk`, trello: `@zalishchuk`
-* Skills:
+* Skills: `React+`, `UI`
 #### Loty Gero
 * Telegram: `@Madness_Rubicon`, discord: `Loty Gero#5386`, github: `Lotgyero`, trello: `@lotygero`
-* Skills:
+* Skills: `Websocket`
 
 ## Python Developers
 #### Alexander Lushkov
 * Telegram: `@Alex_DST`, discord: `Blackshape Hero#6770`, github: `CQAltair`, trello `@saberlenger`
-* Skills:
+* Skills: `PostgreSQL`
 #### Morty
 * Telegram: `@fun_off`, discord: `Morty#6600`, github: `@uristlikot`, trello: `@uristlikot`
 * Skills: `Telegram`
