@@ -4,7 +4,7 @@
 ## Director
 #### Ancho
 * Telegram: `@Anon4k`, discord: `Ancho#7777`, github: `Anchos`, trello: `@ancho1`
-* Skills: `Chief marketing and analytics Officer` `Marketing Lead` Bussines Development Manager`
+* Skills: `Chief marketing and analytics Officer` `Marketing Lead` `Bussines Development Manager`
 
 ## Business analytic
 #### User
