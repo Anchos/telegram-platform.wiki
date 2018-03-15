@@ -1,3 +1,7 @@
+# Rival
+
+* http://telegra.ph/Vnesite-kreslo---TGStatRU-03-14
+
 # Actors
 
 
