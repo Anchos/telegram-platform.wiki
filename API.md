@@ -26,6 +26,7 @@ let resp = {
   from: 'server',
   session_id: 'f8ffeaca-15ce-442c-9ad0-a859f1acd6c0', // already new UUID-v4 SID with updated expiration time
   expires_in: 172800, // 2 days in seconds, parameter for auto renew session ID via JS
+  // PROPOSAL: full timestamp instead of timing in seconds for better coverage
   user_id: undefined | 12345 // provides integer ID if the user has been already logged in
 }
 // update document.localStorage session_id field
