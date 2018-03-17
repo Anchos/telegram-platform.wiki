@@ -1,6 +1,8 @@
 # Rival
 
-* http://telegra.ph/Vnesite-kreslo---TGStatRU-03-14
+* http://telegra.ph/Vnesite-kreslo---TGStatRU-03-14, https://tlgrm.ru/channels
+* https://tgstat.com
+* https://telemetr.me/channels
 
 # Actors
 
