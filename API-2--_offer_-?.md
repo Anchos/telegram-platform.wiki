@@ -174,7 +174,7 @@ resp = {
 // In another case, if we wouldn't sacrifice abstraction then we potentially will be more safer (json provides just parameters for objects/sections handlers)
 
 
-// И все таки. Ориентироваться на SET и GET - полная хуита. ИМХО
+// И все таки. Ориентироваться на SET и GET - такое себе. ИМХО
 // Ориентируясь на Объекты, Разделы, у нас не будет появляться всякого разного бреда. У нас все будет четко разделено.
 // Не будет возникать вот такой ебаной дилемы:
 //      У нас при авторизации при запросе от сервера устанавливаются параметры для юзера... 
