@@ -5,7 +5,7 @@ let resp = {
   id: 0123, // monotonic integer,
   type: 'INIT' | 'AUTH' | '{etc}',
   from: 'client' | 'server',
-  status: 1001 // error code
+  status: 'database_not_responded' // error atom
 }
 ```
 
