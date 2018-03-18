@@ -4,6 +4,7 @@
 ## -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 # General API discription
 ## # //General bone
+```javascript
 req / resp = {
     id: int,
     session_id: uuid, //add1
@@ -14,6 +15,7 @@ req / resp = {
     from: ("server" | "client"), //It's useless, i think
     error: (0 | undefined | str | ("database_not_responded" | ...))
 }
+```
 ## // Below's note is explaining req/resp requirements so better 
 ## // // //
 ## //  Actions:
@@ -58,12 +60,15 @@ req / resp = {
 
 ## //  "INIT"
 ### //Request:
+```javascript
 req = {
     id: int,
     action: "INIT",
     from: "client" //It's useless, i think
 }
+```
 ### //Successful resp:
+```javascript
 resp = {
     id: int,
     action: "SET",
@@ -73,7 +78,9 @@ resp = {
     from: "server", //It's useless, i think
     error: 0
 }
+```
 ### //Prefered variant 1:
+```javascript
 resp = {
     id: int,
     action: "SET",
@@ -83,7 +90,9 @@ resp = {
     from: "server", //It's useless, i think
     error: 0
 }
+```
 ### //Prefered variant 2:
+```javascript
 resp = {
     id: int,
     action: "SET",
@@ -93,17 +102,21 @@ resp = {
     from: "server", //It's useless, i think
     error: 0
 }
+```
 
 ## //  "AUTH"
 ### //Here session_id is same, it's not changing. Just additional returning to be more logically correct 
 ### //Request 1:
+```javascript
 req = {
     id: int,
     session_id: uuid,
     action: "AUTH",
     from: "client" //It's useless, I think
 }
+```
 ### //Successful resp 1:
+```javascript
 resp = {
     id: int,
     action: "AUTH",
@@ -112,10 +125,12 @@ resp = {
     from: "server", //It's useless, I think
     error: 0
 }
+```
 ### // Here the client will contact with the bot. The bot will set information of the user to databese or return it to the main server script and it will set it the database.
 ### // Then server call client
 ### // ! Here, I'd prefer to client will be periodically ascing for status of the task. But... If not, then ok. Will try to realize websocket-like user-to-server&server-to-user data transfering.
 ### //Request 2:
+```javascript
 req = {
     id: int,
     action: "AUTH", ### // А вот тут, становится видно, почему лучше топить за объектно-ориентированную парадигму (в нешем контексте). 
@@ -131,17 +146,21 @@ req = {
     action: "AUTH",
     from: "server" //It's useless, I think
 }
+```
 ### //Successful resp 2:
+```javascript
 resp = {
     id: int,
     session_id: uuid,
     from: "client", //It's useless, i think
     error: 0
 }
+```
 
 
 ## //  [change user telegram_id] //just example, I don't know now will user be able to change telegram_id
 ### //Request:
+```javascript
 req = {
     id: int,
     session_id: uuid,
@@ -151,18 +170,23 @@ req = {
     data: int,
     from: "client" //It's useless, i think
 }
+```
 ### //Successful resp:
+```javascript
 resp = {
     id: int,
     from: "server", //It's useless, i think
     error: 0
 }
+```
 ### //Error resp: [bad session_id]
+```javascript
 resp = {
     id: int,
     from: "server", //It's useless, i think
     error: "bad_session_id"
 }
+```
 // ^ At this error client should use error hander, which will set session_id to blank and initialize authorization
 
 ## // A 'let's think' letter
