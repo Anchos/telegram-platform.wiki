@@ -1,10 +1,11 @@
+```javascript
 //This API notes may be, sould be and will be explained and corrected
 //BUT Please do not remove something general and huge
 //And do not impair it pls
-### -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
-# General API discription
-## # //General bone
-```javascript
+ -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+ General API discription
+  //General bone
+js1
 req / resp = {
     id: int,
     session_id: uuid, //add1
@@ -15,7 +16,7 @@ req / resp = {
     from: ("server" | "client"), //It's useless, i think
     error: (0 | undefined | str | ("database_not_responded" | ...))
 }
-```
+js2
 // Below's note is explaining req/resp requirements so better 
 // // //
 //  Actions:
@@ -55,20 +56,20 @@ req / resp = {
 // Therefore, we should name them more logically, or just 'easy-iterable' (like hellround1, hellround2 and hellround3)
 
 
-### -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=--=-
-# //Examples
+ -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=--=-
+ //Examples
 
-## //  "INIT"
-### //Request:
-```javascript
+ //  "INIT"
+ //Request:
+js1
 req = {
     id: int,
     action: "INIT",
     from: "client" //It's useless, i think
 }
-```
-### //Successful resp:
-```javascript
+js2
+ //Successful resp:
+js1
 resp = {
     id: int,
     action: "SET",
@@ -78,9 +79,9 @@ resp = {
     from: "server", //It's useless, i think
     error: 0
 }
-```
-### //Prefered variant 1:
-```javascript
+js2
+ //Prefered variant 1:
+js1
 resp = {
     id: int,
     action: "SET",
@@ -90,9 +91,9 @@ resp = {
     from: "server", //It's useless, i think
     error: 0
 }
-```
-### //Prefered variant 2:
-```javascript
+js2
+ //Prefered variant 2:
+js1
 resp = {
     id: int,
     action: "SET",
@@ -102,21 +103,21 @@ resp = {
     from: "server", //It's useless, i think
     error: 0
 }
-```
+js2
 
-## //  "AUTH"
+ //  "AUTH"
 //Here session_id is same, it's not changing. Just additional returning to be more logically correct 
 //Request 1:
-```javascript
+js1
 req = {
     id: int,
     session_id: uuid,
     action: "AUTH",
     from: "client" //It's useless, I think
 }
-```
-### //Successful resp 1:
-```javascript
+js2
+ //Successful resp 1:
+js1
 resp = {
     id: int,
     action: "AUTH",
@@ -125,15 +126,15 @@ resp = {
     from: "server", //It's useless, I think
     error: 0
 }
-```
+js2
 // Here the client will contact with the bot. The bot will set information of the user to databese or return it to the main server script and it will set it the database.
 // Then server call client
 // ! Here, I'd prefer to client will be periodically ascing for status of the task. But... If not, then ok. Will try to realize websocket-like user-to-server&server-to-user data transfering.
 //Request 2:
-```javascript
+js1
 req = {
     id: int,
-    action: "AUTH", ### // А вот тут, становится видно, почему лучше топить за объектно-ориентированную парадигму (в нешем контексте). 
+    action: "AUTH",  // А вот тут, становится видно, почему лучше топить за объектно-ориентированную парадигму (в нешем контексте). 
      //Ибо если мы ставим SET, то этот запрос, если сохранять каноничность, 'по заголовкам', никак не будет отличаться от обычной операции устанвоки какого либо параметра
      //Мы можем либо перегрузить (не в стандартном смысле) action "AUTH", прописывая для него то, что уже прописано для SET. Либо нам придется отличать запрос авторизации от
      //запроса установки какого-либо параметра по наличию поля user_info или какой подобный костыль
@@ -146,21 +147,21 @@ req = {
     action: "AUTH",
     from: "server" //It's useless, I think
 }
-```
-### //Successful resp 2:
-```javascript
+js2
+ //Successful resp 2:
+js1
 resp = {
     id: int,
     session_id: uuid,
     from: "client", //It's useless, i think
     error: 0
 }
-```
+js2
 
 
-## //  [change user telegram_id] //just example, I don't know now will user be able to change telegram_id
-### //Request:
-```javascript
+ //  [change user telegram_id] //just example, I don't know now will user be able to change telegram_id
+ //Request:
+js1
 req = {
     id: int,
     session_id: uuid,
@@ -170,23 +171,23 @@ req = {
     data: int,
     from: "client" //It's useless, i think
 }
-```
-### //Successful resp:
-```javascript
+js2
+ //Successful resp:
+js1
 resp = {
     id: int,
     from: "server", //It's useless, i think
     error: 0
 }
-```
-### //Error resp: [bad session_id]
-```javascript
+js2
+ //Error resp: [bad session_id]
+js1
 resp = {
     id: int,
     from: "server", //It's useless, i think
     error: "bad_session_id"
 }
-```
+js2
 // ^ At this error client should use error hander, which will set session_id to blank and initialize authorization
 
 // A 'let's think' letter
@@ -205,3 +206,4 @@ resp = {
 //      Нам их устанавливать через SET? А тогда дальнейший ход авторизации прикручивать как костыль
 //      (к примеру, определять что после этого запроса надо продолжить регитсрацию, по наличию у него параметра user_info),
 //      или все же прописывать в AUTH, отдельный SET, т.е. дублировать код?
+```
