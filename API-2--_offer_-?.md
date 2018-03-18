@@ -1,7 +1,7 @@
 //This API notes may be, sould be and will be explained and corrected
 //BUT Please do not remove something general and huge
 //And do not impair it pls
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+### -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 # General API discription
 ## # //General bone
 ```javascript
@@ -55,7 +55,7 @@ req / resp = {
 // Therefore, we should name them more logically, or just 'easy-iterable' (like hellround1, hellround2 and hellround3)
 
 
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=--=-
+### -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=--=-
 # //Examples
 
 ## //  "INIT"
