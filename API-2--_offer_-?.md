@@ -161,7 +161,7 @@ resp = {
 resp = {
     id: int,
     from: "server", //It's useless, i think
-    error: "bad_session_id"
+    error: "bad_session"
 }
 // ^ At this error client should use error hander, which will set session_id to blank and initialize authorization
 
