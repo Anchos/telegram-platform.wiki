@@ -1,4 +1,13 @@
-## Global response messages from backend
+## General bone
+```javascript
+let req = resp = {
+  id: 0123, // monotonic integer
+  action: 'INIT' | 'AUTH' | 'GET' | 'SET' | 'UPDATE',
+  status: undefined | 'error_atom'
+}
+```
+
+## Error messages from backend
 ```javascript
 
 let resp = {
