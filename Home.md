@@ -6,9 +6,6 @@
 
 # Actors
 
-## Адский Парень
-#### Chebyrash
-* Telegram: `@chebyrash`
 
 ## Director
 #### Ancho
@@ -34,6 +31,9 @@
 * Skills: `Websocket`
 
 ## Python Developers
+#### Petr
+* Everywhere: `@chebyrash`
+* Skills: `Python, Golang`
 #### Alexander Lushkov
 * Telegram: `@Alex_DST`, discord: `Blackshape Hero#6770`, github: `CQAltair`, trello `@saberlenger`
 * Skills: `PostgreSQL`
