@@ -6,6 +6,9 @@
 
 # Actors
 
+## Адский Парень
+#### Chebyrash
+* Telegram: `@chebyrash`
 
 ## Director
 #### Ancho
