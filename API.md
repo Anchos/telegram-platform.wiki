@@ -3,7 +3,7 @@
 let req = resp = {
   id: 0123, // monotonic integer
   action: 'INIT' | 'AUTH' | 'GET' | 'SET' | 'UPDATE',
-  // status: undefined | 'error_atom'
+  status: 'ok' // needs review
   error: undefined | 'error_atom',
 }
 ```
@@ -14,7 +14,7 @@ let req = resp = {
 let resp = {
   id: 0123, // monotonic integer,
   action: 'INIT' | 'AUTH' | '{etc}',
-  // status: 'database_not_responded' // error atom
+  status: 'ok' // needs review
   error: 'database_not_responded'
 }
 ```
