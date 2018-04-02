@@ -14,7 +14,8 @@ let req = resp = {
 let resp = {
   id: 0123, // monotonic integer,
   action: 'INIT' | 'AUTH' | '{etc}',
-  status: 'database_not_responded' // error atom
+  // status: 'database_not_responded' // error atom
+  error: 'database_not_responded'
 }
 ```
 
