@@ -3,7 +3,8 @@
 let req = resp = {
   id: 0123, // monotonic integer
   action: 'INIT' | 'AUTH' | 'GET' | 'SET' | 'UPDATE',
-  status: undefined | 'error_atom'
+  // status: undefined | 'error_atom'
+  error: undefined | 'error_atom',
 }
 ```
 
