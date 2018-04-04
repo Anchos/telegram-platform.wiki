@@ -27,7 +27,7 @@
 * Skills: `Python, Golang`
 #### Alexander Lushkov
 * Telegram: `@Alex_DST`, discord: `Blackshape Hero#6770`, github: `CQAltair`, trello: `@saberlenger`
-* Skills: `PostgreSQL`
+* Skills: `Python`, `PostgreSQL`
 #### Morty
 * Telegram: `@fun_off`, discord: `Morty#6600`, github: `@uristlikot`, trello: `@uristlikot`
 * Skills: `Telegram`
