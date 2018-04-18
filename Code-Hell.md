@@ -21,7 +21,7 @@ def get_bots(offset = 0, count = 48):
         print(record)
     print(len(data))
 
-# get_bots()
+get_bots(1)
 
 def print_stickes_field(data, field):
     if field in data:
