@@ -32,7 +32,7 @@ After login button has been pressed and client pressed **start** in bot
 
 ## Request
 
-https://t.me/medev_bot?start=${connectionId}
+https://t.me/medev_bot?start=${connection_id}
 
 ## Response
 
