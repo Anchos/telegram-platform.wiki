@@ -22,8 +22,18 @@
 {
   "session_id": "XXX",
   "connection_id": "XXX",
-  "expires_in": 172800,
-  // if session is authenticated
+  "expires_in": 172800
+}
+```
+
+# AUTH
+
+After login button has been pressed and client pressed **start** in bot
+
+## Response
+
+```json
+{
   "user_id": 123456789,
   "first_name": "XXX",
   "username": "XXX",
