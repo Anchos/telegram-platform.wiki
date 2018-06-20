@@ -52,8 +52,8 @@ After login button has been pressed and client pressed **start** in bot
   "offset": 0, // optional
   "title": "XXX", // optional
   "category": "XXX", // optional
-  "members": [0, 0], // optional, must be of .length === 2
-  "cost": [0, 0] // optional, must of .length === 2
+  "members": [0, 0], // optional, must be .length === 2
+  "cost": [0, 0] // optional, must be .length === 2
 }
 ```
 
