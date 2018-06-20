@@ -96,3 +96,42 @@ After login button has been pressed and client pressed **start** in bot
 }
 ```
 
+# VERIFY_CHANNEL
+
+## Request
+
+```json
+{
+  "username": "XXX" // required
+}
+```
+
+## Response
+
+```json
+{
+  "is_admin": true
+  OR
+  "error": "XXX"
+}
+```
+
+# UPDATE_CHANNEL
+
+## Request
+
+```json
+{
+  "username": "XXX" // required
+}
+```
+
+## Response
+
+```json
+{
+  "updated": true
+  OR
+  "error": "channel does not exist"
+}
+```
