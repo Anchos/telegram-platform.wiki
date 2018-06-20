@@ -62,7 +62,25 @@ After login button has been pressed and client pressed **start** in bot
 ```json
 {
   "data": {
-    "items": [], // array of channels
+    "items": [
+      {
+        "category": "XXX",
+        "cost": 0,
+        "description": "XXX",
+        "id": 0,
+        "language": "XXX",
+        "members": 0,
+        "members_growth": 0,
+        "photo": "XXX",
+        "telegram_id": -1,
+        "title": "XXX",
+        "username": "@XXX",
+        "verified": true,
+        "views": 0,
+        "views_growth": 0,
+        "vip": true
+      }
+    ], // array of channels
     "categories": [
       {
         "category": "XXX",
@@ -91,7 +109,23 @@ After login button has been pressed and client pressed **start** in bot
 ```json
 {
   "data": {
-    "channel": {}
+    "channel": {
+      "category": "XXX",
+      "cost": 0,
+      "description": "XXX",
+      "id": 0,
+      "language": "XXX",
+      "members": 0,
+      "members_growth": 0,
+      "photo": "XXX",
+      "telegram_id": -1,
+      "title": "XXX",
+      "username": "@XXX",
+      "verified": true,
+      "views": 0,
+      "views_growth": 0,
+      "vip": true
+    }
   }
 }
 ```
