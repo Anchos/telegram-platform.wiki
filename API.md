@@ -90,8 +90,6 @@ After login button has been pressed and client pressed **start** in bot
 
 ```json
 {
-  "id": 0,
-  "action": "FETCH_CHANNELS",
   "data": {
     "channel": {}
   }
