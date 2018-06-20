@@ -1,13 +1,18 @@
+# Any Generic Request
+```json
+{
+  "id": 0, // required
+  "action": "XXX" // required
+}
+```
+
 # INIT
 
 ## Request
 
 ```json
 {
-  "id": 0,
-  "action": "INIT",
-  "type": "", // deprecated, but still required at the moment
-  "session_id": "XXX"
+  "session_id": "XXX" // optional
 }
 ```
 
@@ -15,9 +20,6 @@
 
 ```json
 {
-  "id": 0,
-  "action": "INIT",
-  "type": "", //deprecated, but still required at the moment
   "session_id": "XXX",
   "connection_id": "XXX",
   "expires_in": 172800,
@@ -36,17 +38,12 @@
 
 ```json
 {
-  "id": 0,
-  "action": "FETCH_CHANNELS",
-  "type": "", // deprecated, but still required at the moment
-  // pagination
-  "count": 0,
-  "offset": 0,
-  // params
-  "title": "XXX",
-  "category": "XXX",
-  "members": 0,
-  "cost": 0
+  "count": 0, // optional
+  "offset": 0, // optional
+  "title": "XXX", // optional
+  "category": "XXX", // optional
+  "members": [0, 0], // optional, must be of .length === 2
+  "cost": [0, 0] // optional, must of .length === 2
 }
 ```
 
@@ -54,9 +51,6 @@
 
 ```json
 {
-  "id": 0,
-  "action": "FETCH_CHANNELS",
-  "type": "", // deprecated, but still required at the moment
   "data": {
     "items": [], // array of channels
     "categories": [
@@ -78,10 +72,7 @@
 
 ```json
 {
-  "id": 0,
-  "action": "FETCH_CHANNELS",
-  "type": "", // deprecated, but still required at the moment
-  "username": "XXX"
+  "username": "XXX" // required
 }
 ```
 
@@ -91,9 +82,9 @@
 {
   "id": 0,
   "action": "FETCH_CHANNELS",
-  "type": "", // deprecated, but still required at the moment
   "data": {
     "channel": {}
   }
 }
 ```
+
