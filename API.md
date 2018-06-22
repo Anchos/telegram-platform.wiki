@@ -40,7 +40,7 @@ https://t.me/medev_bot?start=${connection_id}
 {
   "user_id": 123456789,
   "first_name": "XXX",
-  "username": "XXX",
+  "username": "@XXX",
   "language_code": "XXX",
   "photo": "XXX"
 }
@@ -58,6 +58,7 @@ https://t.me/medev_bot?start=${connection_id}
   "category": "XXX", // optional
   "members": [0, 0], // optional, must be .length === 2
   "cost": [0, 0] // optional, must be .length === 2
+  "likes": [0, 0] // optional, must be .length === 2
 }
 ```
 
@@ -82,7 +83,8 @@ https://t.me/medev_bot?start=${connection_id}
         "verified": true,
         "views": 0,
         "views_growth": 0,
-        "vip": true
+        "vip": true,
+        "likes": 0
       }
     ], // array of channels
     "categories": [
@@ -94,6 +96,7 @@ https://t.me/medev_bot?start=${connection_id}
     "total": 0,
     "max_members": 0,
     "max_cost": 0
+    "max_likes": 0
   }
 }
 ```
@@ -104,7 +107,7 @@ https://t.me/medev_bot?start=${connection_id}
 
 ```json
 {
-  "username": "XXX" // required
+  "username": "@XXX" // required
 }
 ```
 
@@ -128,7 +131,8 @@ https://t.me/medev_bot?start=${connection_id}
       "verified": true,
       "views": 0,
       "views_growth": 0,
-      "vip": true
+      "vip": true,
+      "likes": 0
     }
   }
 }
@@ -140,7 +144,7 @@ https://t.me/medev_bot?start=${connection_id}
 
 ```json
 {
-  "username": "XXX" // required
+  "username": "@XXX" // required
 }
 ```
 
@@ -160,7 +164,7 @@ https://t.me/medev_bot?start=${connection_id}
 
 ```json
 {
-  "username": "XXX" // required
+  "username": "@XXX" // required
 }
 ```
 
@@ -173,3 +177,44 @@ https://t.me/medev_bot?start=${connection_id}
   "error": "channel does not exist"
 }
 ```
+
+# LIKE_CHANNEL
+
+## Request
+
+```json
+{
+  "username": "@XXX" // required
+}
+```
+
+## Response
+
+```json
+{
+  "liked": true
+  OR
+  "error": "XXX"
+}
+```
+
+# DISLIKE_CHANNEL
+
+## Request
+
+```json
+{
+  "username": "@XXX" // required
+}
+```
+
+## Response
+
+```json
+{
+  "disliked": true
+  OR
+  "error": "XXX"
+}
+```
+
