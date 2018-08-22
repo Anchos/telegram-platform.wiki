@@ -80,7 +80,7 @@ Get the list of available categories for channels
 
 ```json
 {
-  "categories": [
+  "items": [
     {
       "id": 1,  // int, numeric ID of category, used in API requests
       "name": "XXX",  // str, name of category
