@@ -46,6 +46,49 @@ https://t.me/medev_bot?start=${connection_id}
 }
 ```
 
+# LOGOUT
+Disassociate the session and telegram user
+
+## Request
+
+```json
+{
+  // only common fields
+}
+```
+
+## Response
+
+```json
+{
+  // empty object in case of success, error message if don't
+}
+```
+
+# GET_CATEGORIES
+Get the list of available categories for channels
+
+## Request
+
+```json
+{
+  // only common fields
+}
+```
+
+## Response
+
+```json
+{
+  "categories": [
+    {
+      "id": 1,  // int, numeric ID of category, used in API requests
+      "name": "XXX",  // str, name of category
+    }
+  ]
+}
+```
+
 # FETCH_CHANNELS
 
 ## Request
@@ -87,12 +130,6 @@ https://t.me/medev_bot?start=${connection_id}
         "likes": 0
       }
     ], // array of channels
-    "categories": [
-      {
-        "category": "XXX",
-        "count": 0
-      }
-    ],
     "total": 0,
     "max_members": 0,
     "max_cost": 0
