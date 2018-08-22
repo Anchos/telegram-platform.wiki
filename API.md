@@ -133,7 +133,7 @@ Get the list of available categories for channels
     ], // array of channels
     "total": 0,
     "max_members": 0,
-    "max_cost": 0
+    "max_cost": 0,
     "max_likes": 0
   }
 }
