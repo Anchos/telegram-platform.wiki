@@ -85,7 +85,8 @@ Get the list of available categories for channels
       "id": 1,  // int, numeric ID of category, used in API requests
       "name": "XXX",  // str, name of category
     }
-  ]
+  ],
+  "total": 1, // int, items array length
 }
 ```
 
