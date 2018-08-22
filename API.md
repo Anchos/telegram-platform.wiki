@@ -95,13 +95,13 @@ Get the list of available categories for channels
 
 ```json
 {
-  "count": 0, // optional
-  "offset": 0, // optional
-  "title": "XXX", // optional
-  "category": "XXX", // optional
-  "members": [0, 0], // optional, must be .length === 2
-  "cost": [0, 0] // optional, must be .length === 2
-  "likes": [0, 0] // optional, must be .length === 2
+  "count": 0, // optional int, limit results array size
+  "offset": 0, // optional int, paginate over results array
+  "title": "XXX", // optional str, search substring in channel title, case insensitive
+  "category_id": 1, // optional int, get channels from some category
+  "members": [0, 0], // optional array of int, must be .length === 2, get channels with members between arr[0] and arr[1]
+  "cost": [0, 0] // optional array of int, must be .length === 2, get channels with cost between arr[0] and arr[1]
+  "likes": [0, 0] // optional array of int, must be .length === 2, get channels with likes between arr[0] and arr[1]
 }
 ```
 
