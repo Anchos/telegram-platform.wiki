@@ -101,8 +101,11 @@ Get the list of available categories for channels
   "title": "XXX", // optional str, search substring in channel title, case insensitive
   "category_id": 1, // optional int, get channels from some category
   "members": [0, 0], // optional array of int, must be .length === 2, get channels with members between arr[0] and arr[1]
-  "cost": [0, 0] // optional array of int, must be .length === 2, get channels with cost between arr[0] and arr[1]
-  "likes": [0, 0] // optional array of int, must be .length === 2, get channels with likes between arr[0] and arr[1]
+  "cost": [0, 0], // optional array of int, must be .length === 2, get channels with cost between arr[0] and arr[1]
+  "likes": [0, 0], // optional array of int, must be .length === 2, get channels with likes between arr[0] and arr[1]
+  "mut_promo": true, // optional bool, get channels with set/unset mutual promotion flag
+  "verified": true, // optional bool, get only verified/unverified channels
+  "partner": true, // optional bool, get channels with currently active/unactive premium status
 }
 ```
 
