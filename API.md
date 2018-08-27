@@ -1,18 +1,28 @@
 # Any Generic Request
 ```json
 {
-  "id": 0, // required
-  "action": "XXX" // required
+  "id": 0, // int, message ID, to identify server answers
+  "action": "XXX" // str, message type
+}
+```
+
+# Generic error response
+```json
+{
+  "id": 123,  // int, message ID that triggered the error
+  "code": 123,  // int, error code (much like the standard HTTP error codes)
+  "desc": "XXX",  // str, error description
 }
 ```
 
 # INIT
+Start the connection with our server
 
 ## Request
 
 ```json
 {
-  "session_id": "XXX" // optional
+  "session_id": "XXX" // optional str, opaque session ID
 }
 ```
 
@@ -20,14 +30,13 @@
 
 ```json
 {
-  "session_id": "XXX",
-  "connection_id": "XXX",
-  "expires_in": 172800
+  "session_id": "XXX",  // str, opaque unique session ID, need to store this
+  "connection_id": "XXX",  // str, opaque unique connection ID
+  "expires_in": 172800  // int, seconds till session expires
 }
 ```
 
 # AUTH
-
 After login button has been pressed and client pressed **start** in bot
 
 ## Request
@@ -38,11 +47,11 @@ https://t.me/medev_bot?start=${connection_id}
 
 ```json
 {
-  "user_id": 123456789,
-  "first_name": "XXX",
-  "username": "@XXX",
-  "language_code": "XXX",
-  "photo": "XXX"
+  "user_id": 123456789,  // int, unique user ID
+  "first_name": "XXX",  // str, user's first name from telegram
+  "username": "@XXX",  // str, @-based username from telegram
+  "language_code": "XXX",  // str, 2-chars based lowercase language code
+  "photo": "XXX"  // str, URL to latest user profile photo
 }
 ```
 
@@ -65,7 +74,7 @@ Disassociate the session and telegram user
 }
 ```
 
-# GET_CATEGORIES
+# [DEPRICATED] GET_CATEGORIES
 Get the list of available categories for channels
 
 ## Request
@@ -90,7 +99,32 @@ Get the list of available categories for channels
 }
 ```
 
+# GET_TAGS
+Get the list of available tags for channels
+
+## Request
+
+```json
+{
+  "name": "XXX",  // optional str, get tags starting with this string
+}
+```
+
+## Response
+
+```json
+{
+  "items": [
+    {
+      "name": "XXX",  // str, name of tag
+    }
+  ],
+  "total": 1, // int, items array length
+}
+```
+
 # FETCH_CHANNELS
+Get channels list
 
 ## Request
 
@@ -116,39 +150,42 @@ Get the list of available categories for channels
   "data": {
     "items": [
       {
-        "category": "XXX",
-        "cost": 0,
-        "description": "XXX",
-        "id": 0,
-        "language": "XXX",
-        "members": 0,
-        "members_growth": 0,
-        "photo": "XXX",
-        "telegram_id": -1,
-        "title": "XXX",
-        "username": "@XXX",
-        "verified": true,
-        "views": 0,
-        "views_growth": 0,
-        "vip": true,
-        "likes": 0
+        "category_id": 1,  // int, channel category ID
+        "cost": 0,  // int, advertisment cost
+        "description": "XXX",  // str, channel description
+        "id": 0,  // int, channel ID
+        "language": "XX",  // str, 2-symbol based lowercase language code, like 'ru'
+        "members": 0,  // int, channel members count
+        "members_growth": 0,  // int, channel members growth
+        "photo": "XXX",  // str, URL to channel's avatar
+        "telegram_id": -1,  // int, channel's telegram ID
+        "title": "XXX",  // str, channel's title
+        "username": "@XXX",  // str, @-based channel's username ID
+        "verified": true,  // bool, biplane's channel verification status
+        "views": 0,  // int, channel's view statistics
+        "views_growth": 0,  // int, channel's view stats growth
+        "vip": true,  // bool, **DUMMY**, premium channel
+        "likes": 0,  // int, channel likes counter
+        "mutual_promotion": false,  // bool, channel admin wants to participate in mutual promotion
+        "tags": ["XXX", "XXX2"],  // array of str, channel tags
       }
     ], // array of channels
-    "total": 0,
-    "max_members": 0,
-    "max_cost": 0,
-    "max_likes": 0
+    "total": 0,  // int, total number of channels that satisfy the filter provided
+    "max_members": 0,  // int, maximum number of members, database wide
+    "max_cost": 0,  // int, maximum advertisment cost, database wide
+    "max_likes": 0  // int, maximum likes count, database wide
   }
 }
 ```
 
 # FETCH_CHANNEL
+Get single channel
 
 ## Request
 
 ```json
 {
-  "username": "@XXX" // required
+  "username": "@XXX"  // str, @-based channel username
 }
 ```
 
@@ -158,34 +195,37 @@ Get the list of available categories for channels
 {
   "data": {
     "channel": {
-      "category": "XXX",
-      "cost": 0,
-      "description": "XXX",
-      "id": 0,
-      "language": "XXX",
-      "members": 0,
-      "members_growth": 0,
-      "photo": "XXX",
-      "telegram_id": -1,
-      "title": "XXX",
-      "username": "@XXX",
-      "verified": true,
-      "views": 0,
-      "views_growth": 0,
-      "vip": true,
-      "likes": 0
+      "category_id": 1,  // int, channel category ID
+      "cost": 0,  // int, advertisment cost
+      "description": "XXX",  // str, channel description
+      "id": 0,  // int, channel ID
+      "language": "XX",  // str, 2-symbol based lowercase language code, like 'ru'
+      "members": 0,  // int, channel members count
+      "members_growth": 0,  // int, channel members growth
+      "photo": "XXX",  // str, URL to channel's avatar
+      "telegram_id": -1,  // int, channel's telegram ID
+      "title": "XXX",  // str, channel's title
+      "username": "@XXX",  // str, @-based channel's username ID
+      "verified": true,  // bool, biplane's channel verification status
+      "views": 0,  // int, channel's view statistics
+      "views_growth": 0,  // int, channel's view stats growth
+      "vip": true,  // bool, **DUMMY**, premium channel
+      "likes": 0,  // int, channel likes counter
+      "mutual_promotion": false,  // bool, channel admin wants to participate in mutual promotion
+      "tags": ["XXX", "XXX2"],  // array of str, channel tags
     }
   }
 }
 ```
 
 # VERIFY_CHANNEL
+Try to verify channel moderation permissions
 
 ## Request
 
 ```json
 {
-  "username": "@XXX" // required
+  "username": "@XXX"  // str, @-based channel username
 }
 ```
 
@@ -193,19 +233,18 @@ Get the list of available categories for channels
 
 ```json
 {
-  "is_admin": true
-  OR
-  "error": "XXX"
+  // empty object in case of success, error message if don't
 }
 ```
 
 # UPDATE_CHANNEL
+(re-)Fetch channel data from telegram API. If there is no such channel in our base - add it.
 
 ## Request
 
 ```json
 {
-  "username": "@XXX" // required
+  "username": "@XXX"  // str, @-based channel username
 }
 ```
 
@@ -213,19 +252,19 @@ Get the list of available categories for channels
 
 ```json
 {
-  "updated": true
-  OR
-  "error": "channel does not exist"
+  // empty object in case of success, error message if don't
 }
 ```
 
 # LIKE_CHANNEL
+Like/Dislike channel. Any user can do this.
 
 ## Request
 
 ```json
 {
-  "username": "@XXX" // required
+  "username": "@XXX",  // str, @-based channel username
+  "value": true  // bool, like or dislike
 }
 ```
 
@@ -233,19 +272,24 @@ Get the list of available categories for channels
 
 ```json
 {
-  "liked": true
-  OR
-  "error": "XXX"
+  // empty object in case of success, error message if don't
 }
 ```
 
-# DISLIKE_CHANNEL
+# MODIFY_CHANNEL
+Set channel parameters. Only verified channel moderator can do this
 
 ## Request
 
 ```json
 {
-  "username": "@XXX" // required
+  "username": "@XXX"  // str, @-based channel username
+  "category_id": 1,  // optional int, category ID to set
+  "tags": ["XXX", "XX2"],  // optional str, tags array to set, new custom tags also can be defined here
+  "mut_promo": true,  // optional bool, set the mutual_promotion flag for channel
+  "cost": 0,  // optional int, set channel advertisment cost
+  "language": "XX",  // optional str, set channel language (2-symbol based lowercase, like "ru")
+  "description": "XXXX",  // optional str, set channel description
 }
 ```
 
@@ -253,9 +297,29 @@ Get the list of available categories for channels
 
 ```json
 {
-  "disliked": true
-  OR
-  "error": "XXX"
+  "data": {
+    "channel": {
+      "category_id": 1,  // int, channel category ID
+      "cost": 0,  // int, advertisment cost
+      "description": "XXX",  // str, channel description
+      "id": 0,  // int, channel ID
+      "language": "XX",  // str, 2-symbol based lowercase language code, like 'ru'
+      "members": 0,  // int, channel members count
+      "members_growth": 0,  // int, channel members growth
+      "photo": "XXX",  // str, URL to channel's avatar
+      "telegram_id": -1,  // int, channel's telegram ID
+      "title": "XXX",  // str, channel's title
+      "username": "@XXX",  // str, @-based channel's username ID
+      "verified": true,  // bool, biplane's channel verification status
+      "views": 0,  // int, channel's view statistics
+      "views_growth": 0,  // int, channel's view stats growth
+      "vip": true,  // bool, **DUMMY**, premium channel
+      "likes": 0,  // int, channel likes counter
+      "mutual_promotion": false,  // bool, channel admin wants to participate in mutual promotion
+      "tags": ["XXX", "XXX2"],  // array of str, channel tags
+    }
+  }
 }
 ```
+
 
