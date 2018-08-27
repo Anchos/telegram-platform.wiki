@@ -51,7 +51,7 @@ https://t.me/medev_bot?start=${connection_id}
   "first_name": "XXX",  // str, user's first name from telegram
   "username": "@XXX",  // str, @-based username from telegram
   "language_code": "XXX",  // str, 2-chars based lowercase language code
-  "photo": "XXX"  // str, URL to latest user profile photo
+  "photo": "XXX"  // str, URL to latest user profile photo, can be null
 }
 ```
 
@@ -157,7 +157,7 @@ Get channels list
         "language": "XX",  // str, 2-symbol based lowercase language code, like 'ru'
         "members": 0,  // int, channel members count
         "members_growth": 0,  // int, channel members growth
-        "photo": "XXX",  // str, URL to channel's avatar
+        "photo": "XXX",  // str, URL to channel's avatar, can be null
         "telegram_id": -1,  // int, channel's telegram ID
         "title": "XXX",  // str, channel's title
         "username": "@XXX",  // str, @-based channel's username ID
@@ -202,7 +202,7 @@ Get single channel
       "language": "XX",  // str, 2-symbol based lowercase language code, like 'ru'
       "members": 0,  // int, channel members count
       "members_growth": 0,  // int, channel members growth
-      "photo": "XXX",  // str, URL to channel's avatar
+      "photo": "XXX",  // str, URL to channel's avatar, can be null
       "telegram_id": -1,  // int, channel's telegram ID
       "title": "XXX",  // str, channel's title
       "username": "@XXX",  // str, @-based channel's username ID
@@ -306,7 +306,7 @@ Set channel parameters. Only verified channel moderator can do this
       "language": "XX",  // str, 2-symbol based lowercase language code, like 'ru'
       "members": 0,  // int, channel members count
       "members_growth": 0,  // int, channel members growth
-      "photo": "XXX",  // str, URL to channel's avatar
+      "photo": "XXX",  // str, URL to channel's avatar, can be null
       "telegram_id": -1,  // int, channel's telegram ID
       "title": "XXX",  // str, channel's title
       "username": "@XXX",  // str, @-based channel's username ID
