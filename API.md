@@ -194,26 +194,24 @@ Get single channel
 ```json
 {
   "data": {
-    "channel": {
-      "category_id": 1,  // int, channel category ID
-      "cost": 0,  // int, advertisment cost
-      "description": "XXX",  // str, channel description
-      "id": 0,  // int, channel ID
-      "language": "XX",  // str, 2-symbol based lowercase language code, like 'ru'
-      "members": 0,  // int, channel members count
-      "members_growth": 0,  // int, channel members growth
-      "photo": "XXX",  // str, URL to channel's avatar, can be null
-      "telegram_id": -1,  // int, channel's telegram ID
-      "title": "XXX",  // str, channel's title
-      "username": "@XXX",  // str, @-based channel's username ID
-      "verified": true,  // bool, biplane's channel verification status
-      "views": 0,  // int, channel's view statistics
-      "views_growth": 0,  // int, channel's view stats growth
-      "vip": true,  // bool, **DUMMY**, premium channel
-      "likes": 0,  // int, channel likes counter
-      "mutual_promotion": false,  // bool, channel admin wants to participate in mutual promotion
-      "tags": ["XXX", "XXX2"],  // array of str, channel tags
-    }
+    "category_id": 1,  // int, channel category ID
+    "cost": 0,  // int, advertisment cost
+    "description": "XXX",  // str, channel description
+    "id": 0,  // int, channel ID
+    "language": "XX",  // str, 2-symbol based lowercase language code, like 'ru'
+    "members": 0,  // int, channel members count
+    "members_growth": 0,  // int, channel members growth
+    "photo": "XXX",  // str, URL to channel's avatar, can be null
+    "telegram_id": -1,  // int, channel's telegram ID
+    "title": "XXX",  // str, channel's title
+    "username": "@XXX",  // str, @-based channel's username ID
+    "verified": true,  // bool, biplane's channel verification status
+    "views": 0,  // int, channel's view statistics
+    "views_growth": 0,  // int, channel's view stats growth
+    "vip": true,  // bool, **DUMMY**, premium channel
+    "likes": 0,  // int, channel likes counter
+    "mutual_promotion": false,  // bool, channel admin wants to participate in mutual promotion
+    "tags": ["XXX", "XXX2"],  // array of str, channel tags
   }
 }
 ```
@@ -298,26 +296,24 @@ Set channel parameters. Only verified channel moderator can do this
 ```json
 {
   "data": {
-    "channel": {
-      "category_id": 1,  // int, channel category ID
-      "cost": 0,  // int, advertisment cost
-      "description": "XXX",  // str, channel description
-      "id": 0,  // int, channel ID
-      "language": "XX",  // str, 2-symbol based lowercase language code, like 'ru'
-      "members": 0,  // int, channel members count
-      "members_growth": 0,  // int, channel members growth
-      "photo": "XXX",  // str, URL to channel's avatar, can be null
-      "telegram_id": -1,  // int, channel's telegram ID
-      "title": "XXX",  // str, channel's title
-      "username": "@XXX",  // str, @-based channel's username ID
-      "verified": true,  // bool, biplane's channel verification status
-      "views": 0,  // int, channel's view statistics
-      "views_growth": 0,  // int, channel's view stats growth
-      "vip": true,  // bool, **DUMMY**, premium channel
-      "likes": 0,  // int, channel likes counter
-      "mutual_promotion": false,  // bool, channel admin wants to participate in mutual promotion
-      "tags": ["XXX", "XXX2"],  // array of str, channel tags
-    }
+    "category_id": 1,  // int, channel category ID
+    "cost": 0,  // int, advertisment cost
+    "description": "XXX",  // str, channel description
+    "id": 0,  // int, channel ID
+    "language": "XX",  // str, 2-symbol based lowercase language code, like 'ru'
+    "members": 0,  // int, channel members count
+    "members_growth": 0,  // int, channel members growth
+    "photo": "XXX",  // str, URL to channel's avatar, can be null
+    "telegram_id": -1,  // int, channel's telegram ID
+    "title": "XXX",  // str, channel's title
+    "username": "@XXX",  // str, @-based channel's username ID
+    "verified": true,  // bool, biplane's channel verification status
+    "views": 0,  // int, channel's view statistics
+    "views_growth": 0,  // int, channel's view stats growth
+    "vip": true,  // bool, **DUMMY**, premium channel
+    "likes": 0,  // int, channel likes counter
+    "mutual_promotion": false,  // bool, channel admin wants to participate in mutual promotion
+    "tags": ["XXX", "XXX2"],  // array of str, channel tags
   }
 }
 ```
