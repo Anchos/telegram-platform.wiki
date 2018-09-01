@@ -107,6 +107,7 @@ Get the list of available tags for channels
 ```json
 {
   "name": "XXX",  // optional str, get tags starting with this string
+  "language": "XX",  // optional str, 2-chars based language code, if omitted 'ru' is implied
 }
 ```
 
@@ -140,6 +141,7 @@ Get channels list
   "mut_promo": true, // optional bool, get channels with set/unset mutual promotion flag
   "verified": true, // optional bool, get only verified/unverified channels
   "partner": true, // optional bool, get channels with currently active/unactive premium status
+  "language": "XX",  // optional str, 2-chars based language code, if omitted 'ru' is implied
 }
 ```
 
