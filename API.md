@@ -142,6 +142,11 @@ Get channels list
   "verified": true, // optional bool, get only verified/unverified channels
   "partner": true, // optional bool, get channels with currently active/unactive premium status
   "language": "XX",  // optional str, 2-chars based language code, if omitted 'ru' is implied
+  "order": "XXX", // optional str, order channels by some field, supported values: 
+                  //   "+title", "-title" - order by channel title, ascending or descending
+                  //   "+members", "-members" (default) - order by channel members count, ascending or descending
+                  //   "+likes", "-likes" - order by channel likes, ascending or descending
+                  //   "+cost", "-cost" - order by advertisment cost, ascending or descending
 }
 ```
 
