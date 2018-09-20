@@ -325,4 +325,99 @@ Set channel parameters. Only verified channel moderator can do this
 }
 ```
 
+# [Not implemented yet] GET_OFFERS
+Get offers that can be purchased for the channel, like "7 days of channel pinned on main page"
+
+## Request
+
+```json
+{
+}
+```
+
+## Response
+
+```json
+{
+  "items": [
+    {
+      "id": 1,  // int, unique offer ID to use in order creation
+      "price_rub": 3.22,  // float, offer price in RUB
+      "price_usd": 3.22,  // float, offer price in USD
+      "price_eur": 3.22,  // float, offer price in EUR
+      // further fields are related to offer description. It's unlikely that they can be used in frontend
+      "pin_main_days": 1,  // int, pinning on the main page, days
+      "pin_category_days": 1,  // int, pinning on the category page, days
+      "related_days": 1,  // int, show channel as related on other channels page of the same category
+      // More fields are coming soon
+    },
+  ]
+}
+```
+
+# [Not implemented yet] GET_ORDERS
+Get orders history for the channel
+
+## Request
+
+```json
+{
+  "username": "@XXX",  // str, @-based channel username
+  "count": 0, // optional int, limit results array size
+  "offset": 0, // optional int, paginate over results array
+}
+```
+
+## Response
+
+```json
+{
+  "items": [
+    {
+      "id": 1,  // int, unique order ID
+      "user": "@XXX",  // str, @-based telegram user's id who made a order
+      "created": "20180920T00:00:00Z",  // datetime, UTC timestamp when order was created
+      "payment": {  // payment info, can be null if no payment is made yet
+        "amount": 3.22,  // float, offer price in EUR
+        "currency": "XXX",  // str, 3-chars based currecy code (RUB, EUR, USD)
+        "status": "XXX",  // str, payment status: "processing", "ok" or "fail"
+        "processed_at": "20180920T00:00:00Z",  // datetime, UTC timestamp when payment was processed
+      },  
+      "offers": {
+        2: 10,  // key - int, offer ID; value - int, offers count
+      }
+    },
+  ],
+  "total": 0,  // int, total number of orders for the channel
+}
+```
+
+# [Not implemented yet] CREATE_ORDER
+Create order to purchase something for some channel
+
+## Request
+
+```json
+{
+  "username": "@XXX",  // str, @-based channel username
+  "offers": {
+    2: 1,  // key - int, offer ID; value - int, offers count
+  },
+}
+```
+
+## Response
+
+```json
+{
+  "data": {
+    "id": 1,  // int, unique order ID, put it to interkassa's form
+    "user": "@XXX",  // str, @-based telegram user's id who made a order
+    "created": "20180920T00:00:00Z",  // datetime, UTC timestamp when order was created  
+    "offers": {
+      2: 10,  // key - int, offer ID; value - int, offers count
+    }
+  }
+}
+```
 
